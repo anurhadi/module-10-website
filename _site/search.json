@@ -1,0 +1,170 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "My Photo\n\n\n\n\nHello, my name is Ari Nurhadi. Welcome to my Module 10 website. This website showcases my work with Quarto websites, dashboards, Shiny Apps, and Shinylive. It was created to demonstrate both technical skills and the ability to communicate information clearly to an audience.\n\n\n\nMy career aspiration is to build a career where I can combine data, communication, and technology to solve real-world problems. I am especially interested in roles that involve data analysis, reporting, business intelligence, and interactive visualization.\n\n\n\n\nR programming\nData analysis\nData visualization\nQuarto\nDashboard creation\nWritten communication\nProblem-solving\nPresentation design\n\n\n\n\nI am currently studying Business in Marketing at Cal Poly Pomona. Through my coursework, I have been developing skills in data analysis, reporting, visualization, and professional communication.\n\n\n\nThis website includes four major sections:\n\nHome Page – an introduction to my background and goals\n\nDashboard – a visual dashboard created with Quarto\n\nEssay on Shiny Apps – an explanation of Shiny for coworkers\n\nEssay on Shinylive – an explanation of Shinylive and how it differs from traditional Shiny"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Home",
+    "section": "",
+    "text": "Hello, my name is Ari Nurhadi. Welcome to my Module 10 website. This website showcases my work with Quarto websites, dashboards, Shiny Apps, and Shinylive. It was created to demonstrate both technical skills and the ability to communicate information clearly to an audience."
+  },
+  {
+    "objectID": "index.html#career-aspiration",
+    "href": "index.html#career-aspiration",
+    "title": "Home",
+    "section": "",
+    "text": "My career aspiration is to build a career where I can combine data, communication, and technology to solve real-world problems. I am especially interested in roles that involve data analysis, reporting, business intelligence, and interactive visualization."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Home",
+    "section": "",
+    "text": "R programming\nData analysis\nData visualization\nQuarto\nDashboard creation\nWritten communication\nProblem-solving\nPresentation design"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Home",
+    "section": "",
+    "text": "I am currently studying Business in Marketing at Cal Poly Pomona. Through my coursework, I have been developing skills in data analysis, reporting, visualization, and professional communication."
+  },
+  {
+    "objectID": "index.html#website-overview",
+    "href": "index.html#website-overview",
+    "title": "Home",
+    "section": "",
+    "text": "This website includes: - a home page - a dashboard - an essay on Shiny Apps - an essay on Shinylive"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "shinylive.html",
+    "href": "shinylive.html",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "What is Shinylive? How does it differ from traditional Shiny Apps? What are the pros and cons of Shinylive compared with Shiny Apps?\n\n\n\nShinylive is a way to run Shiny applications directly in the browser, without relying on a traditional Shiny server in the same way as standard Shiny deployment.\n\n\n\nTraditional Shiny Apps usually run R on a server. Shinylive is designed for browser-based execution, which makes lightweight deployment easier.\n\n\n\n\nEasier to share\nGood for lightweight projects\nUseful for learning and demonstrations\nCan fit well into static web publishing workflows\n\n\n\n\n\nNot always ideal for complex apps\nMay be less suitable for heavy computation\nSome server-based features may not translate as easily\n\n\n\n\nShinylive is a convenient option for simple, shareable interactive apps, while traditional Shiny remains stronger for more advanced server-based applications."
+  },
+  {
+    "objectID": "shinylive.html#prompt",
+    "href": "shinylive.html#prompt",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "What is Shinylive? How does it differ from traditional Shiny Apps? What are the pros and cons of Shinylive compared with Shiny Apps?"
+  },
+  {
+    "objectID": "shinylive.html#what-is-shinylive",
+    "href": "shinylive.html#what-is-shinylive",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Shinylive is a way to run Shiny applications directly in the browser, without relying on a traditional Shiny server in the same way as standard Shiny deployment."
+  },
+  {
+    "objectID": "shinylive.html#difference-from-traditional-shiny",
+    "href": "shinylive.html#difference-from-traditional-shiny",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Traditional Shiny Apps usually run R on a server. Shinylive is designed for browser-based execution, which makes lightweight deployment easier."
+  },
+  {
+    "objectID": "shinylive.html#pros-of-shinylive",
+    "href": "shinylive.html#pros-of-shinylive",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Easier to share\nGood for lightweight projects\nUseful for learning and demonstrations\nCan fit well into static web publishing workflows"
+  },
+  {
+    "objectID": "shinylive.html#cons-of-shinylive",
+    "href": "shinylive.html#cons-of-shinylive",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Not always ideal for complex apps\nMay be less suitable for heavy computation\nSome server-based features may not translate as easily"
+  },
+  {
+    "objectID": "shinylive.html#conclusion",
+    "href": "shinylive.html#conclusion",
+    "title": "Essay on Shinylive",
+    "section": "",
+    "text": "Shinylive is a convenient option for simple, shareable interactive apps, while traditional Shiny remains stronger for more advanced server-based applications."
+  },
+  {
+    "objectID": "shiny-apps.html",
+    "href": "shiny-apps.html",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Create a lecture note that explains Shiny Apps to coworkers who are new to the topic.\n\n\n\nA Shiny App is an interactive web application built in R. It allows users to interact with data and instantly see updated results, such as plots, tables, or summaries.\n\n\n\nShiny Apps are useful because they move beyond static reports. Users can select options, filter data, and explore results directly in a web interface.\n\n\n\n\n\nThe user interface controls what the audience sees, including titles, buttons, drop-down menus, sliders, and output displays.\n\n\n\nThe server contains the logic of the application. It responds to user inputs and updates the outputs.\n\n\n\n\n\nInteractive\nFlexible\nHelpful for teaching and data exploration\nGood for sharing analysis with others\n\n\n\n\n\nOften needs server hosting\nCan become complicated\nLarger apps may require more setup\n\n\n\n\nShiny Apps are a powerful way to share data interactively and help audiences engage more directly with analysis."
+  },
+  {
+    "objectID": "shiny-apps.html#prompt",
+    "href": "shiny-apps.html#prompt",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Create a lecture note that explains Shiny Apps to coworkers who are new to the topic."
+  },
+  {
+    "objectID": "shiny-apps.html#what-is-a-shiny-app",
+    "href": "shiny-apps.html#what-is-a-shiny-app",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "A Shiny App is an interactive web application built in R. It allows users to interact with data and instantly see updated results, such as plots, tables, or summaries."
+  },
+  {
+    "objectID": "shiny-apps.html#why-shiny-apps-matter",
+    "href": "shiny-apps.html#why-shiny-apps-matter",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Shiny Apps are useful because they move beyond static reports. Users can select options, filter data, and explore results directly in a web interface."
+  },
+  {
+    "objectID": "shiny-apps.html#main-parts-of-a-shiny-app",
+    "href": "shiny-apps.html#main-parts-of-a-shiny-app",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "The user interface controls what the audience sees, including titles, buttons, drop-down menus, sliders, and output displays.\n\n\n\nThe server contains the logic of the application. It responds to user inputs and updates the outputs."
+  },
+  {
+    "objectID": "shiny-apps.html#advantages",
+    "href": "shiny-apps.html#advantages",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Interactive\nFlexible\nHelpful for teaching and data exploration\nGood for sharing analysis with others"
+  },
+  {
+    "objectID": "shiny-apps.html#limitations",
+    "href": "shiny-apps.html#limitations",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Often needs server hosting\nCan become complicated\nLarger apps may require more setup"
+  },
+  {
+    "objectID": "shiny-apps.html#conclusion",
+    "href": "shiny-apps.html#conclusion",
+    "title": "Essay on Shiny Apps",
+    "section": "",
+    "text": "Shiny Apps are a powerful way to share data interactively and help audiences engage more directly with analysis."
+  },
+  {
+    "objectID": "dashboard.html",
+    "href": "dashboard.html",
+    "title": "Dashboard",
+    "section": "",
+    "text": "This dashboard presents a simple data story using a dataset in R."
+  },
+  {
+    "objectID": "index.html#about-this-website",
+    "href": "index.html#about-this-website",
+    "title": "Home",
+    "section": "",
+    "text": "This website includes four major sections:\n\nHome Page – an introduction to my background and goals\n\nDashboard – a visual dashboard created with Quarto\n\nEssay on Shiny Apps – an explanation of Shiny for coworkers\n\nEssay on Shinylive – an explanation of Shinylive and how it differs from traditional Shiny"
+  }
+]

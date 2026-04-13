@@ -1,0 +1,39 @@
+---
+title: "Home"
+---
+
+# Welcome
+
+![My Photo](photo.jpg){width=200px fig-align="center"}
+
+## About Me
+
+Hello, my name is Ari Nurhadi. Welcome to my Module 10 website. This website showcases my work with Quarto websites, dashboards, Shiny Apps, and Shinylive. It was created to demonstrate both technical skills and the ability to communicate information clearly to an audience.
+
+## Career Aspiration
+
+My career aspiration is to build a career where I can combine data, communication, and technology to solve real-world problems. I am especially interested in roles that involve data analysis, reporting, business intelligence, and interactive visualization.
+
+## Skills
+
+- R programming
+- Data analysis
+- Data visualization
+- Quarto
+- Dashboard creation
+- Written communication
+- Problem-solving
+- Presentation design
+
+## Education
+
+I am currently studying Business in Marketing at Cal Poly Pomona. Through my coursework, I have been developing skills in data analysis, reporting, visualization, and professional communication.
+
+## About This Website
+
+This website includes four major sections:
+
+1. **Home Page** – an introduction to my background and goals  
+2. **Dashboard** – a visual dashboard created with Quarto  
+3. **Essay on Shiny Apps** – an explanation of Shiny for coworkers  
+4. **Essay on Shinylive** – an explanation of Shinylive and how it differs from traditional Shiny

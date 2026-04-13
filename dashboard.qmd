@@ -1,0 +1,38 @@
+---
+title: "Dashboard"
+format:
+  dashboard:
+    orientation: rows
+---
+
+# Dashboard
+
+This dashboard presents a simple data story using a dataset in R.
+
+## Row
+
+### Scatter Plot
+
+```{r}
+#| echo: false
+library(ggplot2)
+
+ggplot(mtcars, aes(x = wt, y = mpg)) +
+  geom_point() +
+  labs(
+    title = "Miles Per Gallon vs Weight",
+    x = "Weight",
+    y = "Miles Per Gallon"
+  )
+```
+
+```{r}
+#| echo: false
+ggplot(mtcars, aes(x = factor(cyl))) +
+  geom_bar() +
+  labs(
+    title = "Count of Cars by Cylinders",
+    x = "Cylinders",
+    y = "Count"
+  )
+```

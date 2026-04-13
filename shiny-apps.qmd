@@ -1,0 +1,44 @@
+---
+title: "Essay on Shiny Apps"
+---
+
+# Essay on Shiny Apps
+
+## Prompt
+
+Create a lecture note that explains Shiny Apps to coworkers who are new to the topic.
+
+## What is a Shiny App?
+
+A Shiny App is an interactive web application built in R. It allows users to interact with data and instantly see updated results, such as plots, tables, or summaries.
+
+## Why Shiny Apps Matter
+
+Shiny Apps are useful because they move beyond static reports. Users can select options, filter data, and explore results directly in a web interface.
+
+## Main Parts of a Shiny App
+
+### User Interface
+
+The user interface controls what the audience sees, including titles, buttons, drop-down menus, sliders, and output displays.
+
+### Server
+
+The server contains the logic of the application. It responds to user inputs and updates the outputs.
+
+## Advantages
+
+- Interactive
+- Flexible
+- Helpful for teaching and data exploration
+- Good for sharing analysis with others
+
+## Limitations
+
+- Often needs server hosting
+- Can become complicated
+- Larger apps may require more setup
+
+## Conclusion
+
+Shiny Apps are a powerful way to share data interactively and help audiences engage more directly with analysis.

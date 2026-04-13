@@ -1,0 +1,34 @@
+---
+title: "Essay on Shinylive"
+---
+
+# Essay on Shinylive
+
+## Prompt
+
+What is Shinylive? How does it differ from traditional Shiny Apps? What are the pros and cons of Shinylive compared with Shiny Apps?
+
+## What is Shinylive?
+
+Shinylive is a way to run Shiny applications directly in the browser, without relying on a traditional Shiny server in the same way as standard Shiny deployment.
+
+## Difference from Traditional Shiny
+
+Traditional Shiny Apps usually run R on a server. Shinylive is designed for browser-based execution, which makes lightweight deployment easier.
+
+## Pros of Shinylive
+
+- Easier to share
+- Good for lightweight projects
+- Useful for learning and demonstrations
+- Can fit well into static web publishing workflows
+
+## Cons of Shinylive
+
+- Not always ideal for complex apps
+- May be less suitable for heavy computation
+- Some server-based features may not translate as easily
+
+## Conclusion
+
+Shinylive is a convenient option for simple, shareable interactive apps, while traditional Shiny remains stronger for more advanced server-based applications.
